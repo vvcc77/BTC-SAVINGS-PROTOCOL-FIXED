@@ -1,0 +1,6 @@
+
+[profile.default]
+src = 'contracts'
+out = 'target'
+libs = ['lib']
+optimizer = true
